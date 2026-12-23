@@ -155,7 +155,7 @@ function DownloadDependencies()
 
 function WriteVersionToRuntimeJson
 {
-	$Filename = Join-Path $WorkingDir NuGet\chromiumembeddedframework.runtime.json
+	$Filename = Join-Path $WorkingDir NuGet\BTL.chromiumembeddedframework.runtime.json
 		
 	Write-Diagnostic  "Write Version ($CefPackageVersion) to $Filename"
 	$Regex1  = '": ".*"';
@@ -444,11 +444,11 @@ function Nupkg
 		$archLong = $platform.ArchLong
 
 		# Build packages
-		. $Nuget pack nuget\chromiumembeddedframework.runtime.win.nuspec -NoPackageAnalysis -Version $CefPackageVersion -Properties "Configuration=Release;Platform=$arch;CPlatform=$archLong;" -OutputDirectory nuget
+		. $Nuget pack nuget\BTL.chromiumembeddedframework.runtime.win.nuspec -NoPackageAnalysis -Version $CefPackageVersion -Properties "Configuration=Release;Platform=$arch;CPlatform=$archLong;" -OutputDirectory nuget
 	}
 		
 	# Meta Package
-	. $Nuget pack nuget\chromiumembeddedframework.runtime.nuspec -NoPackageAnalysis -Version $CefPackageVersion -Properties 'Configuration=Release;' -OutputDirectory nuget
+	. $Nuget pack nuget\BTL.chromiumembeddedframework.runtime.nuspec -NoPackageAnalysis -Version $CefPackageVersion -Properties 'Configuration=Release;' -OutputDirectory nuget
 
 	# Build sdk
 	$Filename = Resolve-Path ".\nuget\BTL.cef.sdk.props"

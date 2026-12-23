@@ -17,3 +17,6 @@ _ReSharper*
 out
 *Thumbs.db
 *.bz2
+cef_binary_158.0.7+g8900448+chromium-158.0.8127.108_windows32.zip
+cef_binary_158.0.7+g8900448+chromium-158.0.8127.108_windows64.zip
+cef_binary_158.0.7+g8900448+chromium-158.0.8127.108_windowsarm64.zip

@@ -1,0 +1,19 @@
+{
+  "runtimes": {
+    "win-x64": {
+      "BTL.chromiumembeddedframework.runtime": {
+        "BTL.chromiumembeddedframework.runtime.win-x64": "158.0.7"
+      }
+    },
+    "win-x86": {
+      "BTL.chromiumembeddedframework.runtime": {
+        "BTL.chromiumembeddedframework.runtime.win-x86": "158.0.7"
+      }
+    },
+    "win-arm64": {
+      "BTL.chromiumembeddedframework.runtime": {
+        "BTL.chromiumembeddedframework.runtime.win-arm64": "158.0.7"
+      }
+    },
+  }
+}
